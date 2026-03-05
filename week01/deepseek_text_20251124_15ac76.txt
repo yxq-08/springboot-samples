@@ -1,0 +1,22 @@
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│   藏品类型表     │    │   藏品信息表     │    │   收藏记录表     │
+├─────────────────┤    ├─────────────────┤    ├─────────────────┤
+│ ID (PK)         │    │ ID (PK)         │    │ ID (PK)         │
+│ leixing         │◄---│ cangpinleixing  │    │ username        │
+│ addtime         │    │ cangpinbianhao  │    │ xwid            │
+└─────────────────┘    │ cangpinmingcheng│    │ ziduan          │
+                        │ suoshuniandai   │    │ biao            │
+┌─────────────────┐    │ zhongliang      │    │ addtime         │
+│   评论表         │    │ chicun          │    └─────────────────┘
+├─────────────────┤    │ tupian          │
+│ ID (PK)         │    │ shipin          │    ┌─────────────────┐
+│ xinwenID        │    │ wenben          │    │   浏览次数表     │
+│ pinglunneirong  │    │ jianjie         │    ├─────────────────┤
+│ pinglunren      │    │ fuzeren         │    │ ID (PK)         │
+│ pingfen         │    │ dianjiliang     │    │ hits            │
+│ biao            │    │ issh            │    │ addtime         │
+│ addtime         │    │ addtime         │    └─────────────────┘
+└─────────────────┘    └─────────────────┘
+          │                      │
+          └──────────────────────┘
+              (藏品信息表ID关联)
