@@ -1,0 +1,4 @@
+# 主配置文件：激活开发环境
+spring:
+  profiles:
+    active: dev  # 核心：指定加载 application-dev.yml

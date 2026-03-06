@@ -1,0 +1,7 @@
+# 开发环境配置
+server:
+  port: 8080  # 服务端口，保持默认即可
+app:
+  name: springboot-hello  # 对应@Value("${app.name}")
+  version: 1.0.0          # 对应@Value("${app.version}")
+  env: dev                # 可选，标记环境
